@@ -1,15 +1,18 @@
 #### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,py,fastapi,c,swift,kotlin,firebase,aws,gcp,azure,vercel,terraform,docker&perline=8&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Python, FastAPI, C, Swift, Kotlin, Firebase, AWS, Google Cloud, Azure, Vercel, Terraform, Docker">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tech-stack-dark.svg">
+  <img src="./tech-stack.svg" alt="TypeScript, React, Next.js, Tailwind CSS, Python, FastAPI, C, Swift, Kotlin, Expo, Capacitor, Firebase, AWS, Google Cloud, Azure, Vercel, Terraform, Docker" width="680">
+</picture>
 
 #### Most Used Languages
 
 ```text
-TypeScript    48.21 %   ████████████░░░░░░░░░░░░░
-Python        25.41 %   ██████░░░░░░░░░░░░░░░░░░░
-Swift          7.93 %   ██░░░░░░░░░░░░░░░░░░░░░░░
-JavaScript     5.70 %   █░░░░░░░░░░░░░░░░░░░░░░░░
-Other         12.75 %   ███░░░░░░░░░░░░░░░░░░░░░░
+TypeScript    48.53 %   ████████████░░░░░░░░░░░░░
+Python        25.38 %   ██████░░░░░░░░░░░░░░░░░░░
+Swift          7.92 %   ██░░░░░░░░░░░░░░░░░░░░░░░
+JavaScript     5.71 %   █░░░░░░░░░░░░░░░░░░░░░░░░
+Other         12.46 %   ███░░░░░░░░░░░░░░░░░░░░░░
 ```
 
 #### Find me on
