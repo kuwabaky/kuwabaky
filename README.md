@@ -4,7 +4,13 @@
 
 #### Most Used Languages
 
-<img src="./languages.svg" alt="TypeScript 48.2%, Python 25.4%, Swift 7.9%, JavaScript 5.7%, Other 12.7%" width="440">
+```text
+TypeScript    48.21 %   ████████████░░░░░░░░░░░░░
+Python        25.41 %   ██████░░░░░░░░░░░░░░░░░░░
+Swift          7.93 %   ██░░░░░░░░░░░░░░░░░░░░░░░
+JavaScript     5.70 %   █░░░░░░░░░░░░░░░░░░░░░░░░
+Other         12.75 %   ███░░░░░░░░░░░░░░░░░░░░░░
+```
 
 #### Find me on
 
